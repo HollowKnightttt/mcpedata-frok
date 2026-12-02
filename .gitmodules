@@ -1,0 +1,2 @@
+[submodule "block"]
+	url = https://github.com/CloudburstMC/Nukkit/src/main/java/cn/nukkit/block
